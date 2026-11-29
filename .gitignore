@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec
+
+# 打包产物（走 Releases 上传，不进 git）
+dist/
+build/
+*.exe
+*.zip
+
+# 运行时
+_output/
+_输出/
+*.log
+.profile/
+shots/
+node_modules/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
